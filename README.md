@@ -771,6 +771,7 @@ Awesome LLM Uncertainty, Reliability, & Robustness [[GitHub]](<https://github.co
 - UQLM: Uncertainty Quantification for Language Models [[GitHub]](<https://github.com/cvs-health/uqlm>)
 - SafetyCage: A unified interface for misclassification detection methods (MSP, DOCTOR, Mahalanobis, RED, SPARDACUS) [[GitHub]](<https://github.com/SINTEF/safetycage>)
 - jebadiah-decide: Calibrated per-option probabilities for typed LLM decisions (choice, yes/no, score), read from label-token logits of the open Jebadiah models [[GitHub]](<https://github.com/getainode/jebadiah>)
+- probly: Framework-agnostic uncertainty representation and quantification for machine learning [[GitHub]](<https://github.com/pwhofman/probly>)
 
 ## PyTorch
 

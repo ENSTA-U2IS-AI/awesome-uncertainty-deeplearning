@@ -125,6 +125,7 @@ Table of Contents
 
 **Conference**
 
+- TabMGP: Martingale Posterior with TabPFN [[ICML2026]](<https://proceedings.mlr.press/v306/ng26a.html>)
 - Quantifying Uncertainty in the Presence of Distribution Shifts [[NeurIPS2025]](<https://openreview.net/forum?id=04p7u1gIsv&referrer=%5Bthe%20profile%20of%20Yuli%20Slavutsky%5D(%2Fprofile%3Fid%3D~Yuli_Slavutsky1)>)
 - Training Bayesian Neural Networks with Sparse Subspace Variational Inference [[ICLR2024]](<https://arxiv.org/abs/2402.11025>)
 - Variational Bayesian Last Layers [[ICLR2024]](https://arxiv.org/abs/2404.11599)
@@ -163,6 +164,8 @@ Table of Contents
 
 **Arxiv**
 
+- EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference [[arXiv2026]](<https://arxiv.org/abs/2612.04473>)
+- Uncertainty Quantification for Prior-Data Fitted Networks using Martingale Posteriors [[arXiv2025]](<https://arxiv.org/abs/2505.11325>)
 - Density Uncertainty Layers for Reliable Uncertainty Estimation [[arXiv2023]](<https://arxiv.org/abs/2306.12497>)
 
 ## Ensemble-Methods
@@ -242,6 +245,7 @@ Table of Contents
 **Conference**
 
 - On the Limitations of Temperature Scaling for Distributions with Overlaps [[ICLR2024]](https://arxiv.org/abs/2306.00740)
+- Epistemic Neural Networks [[NeurIPS2023]](<https://proceedings.neurips.cc/paper_files/paper/2023/hash/07fbde96bee50f4e09303fd4f877c2f3-Abstract-Conference.html>)
 - Post-hoc Uncertainty Learning using a Dirichlet Meta-Model [[AAAI2023]](<https://arxiv.org/abs/2212.07359>) - [[PyTorch]](<https://github.com/maohaos2/PosthocUQ>)
 - ProbVLM: Probabilistic Adapter for Frozen Vision-Language Models [[ICCV2023]](<https://openaccess.thecvf.com/content/ICCV2023/html/Upadhyay_ProbVLM_Probabilistic_Adapter_for_Frozen_Vison-Language_Models_ICCV_2023_paper.html>)
 - Out-of-Distribution Detection for Monocular Depth Estimation [[ICCV2023]](<https://arxiv.org/abs/2308.06072>)
@@ -424,6 +428,10 @@ Awesome Evidential Deep Learning [[GitHub]](<https://github.com/MengyuanChen21/A
 
 Awesome Conformal Prediction [[GitHub]](<https://github.com/valeman/awesome-conformal-prediction>)
 
+**Conference**
+
+- Conditional Coverage Diagnostics for Conformal Prediction [[ICML2026]](<https://proceedings.mlr.press/v306/braun26c.html>)
+
 <!-- **Conference**
 
 - Testing for Outliers with Conformal p-values  [[Ann. Statist. 2023]](<https://arxiv.org/abs/2104.08279>) - [[Python]](<https://github.com/msesia/conditional-conformal-pvalues>)
@@ -446,6 +454,7 @@ Awesome Conformal Prediction [[GitHub]](<https://github.com/valeman/awesome-conf
 - Dual Focal Loss for Calibration [[ICML 2023]](https://arxiv.org/abs/2305.13665)
 - What Are Effective Labels for Augmented Data? Improving Calibration and Robustness with AutoLabel [[SaTML2023]](https://arxiv.org/abs/2302.11188)
 - The Devil is in the Margin: Margin-based Label Smoothing for Network Calibration [[CVPR2022]](<https://arxiv.org/abs/2111.15430>) - [[PyTorch]](<https://github.com/by-liu/mbls>)
+- Evaluating High-Order Predictive Distributions in Deep Learning [[UAI2022]](<https://proceedings.mlr.press/v180/osband22a.html>)
 - AdaFocal: Calibration-aware Adaptive Focal Loss [[NeurIPS2022]](https://arxiv.org/abs/2211.11838)
 - Calibrating Deep Neural Networks by Pairwise Constraints [[CVPR2022]](<https://openaccess.thecvf.com/content/CVPR2022/html/Cheng_Calibrating_Deep_Neural_Networks_by_Pairwise_Constraints_CVPR_2022_paper.html>)
 - Top-label calibration and multiclass-to-binary reductions [[ICLR2022]](<https://openreview.net/forum?id=WqoBaaPHS->)
@@ -481,6 +490,7 @@ Awesome Conformal Prediction [[GitHub]](<https://github.com/valeman/awesome-conf
 
 **Arxiv**
 
+- Unit-level aggregation breaks coverage in causal foundation models [[arXiv2026]](<https://arxiv.org/abs/2610.22770>)
 - Towards Understanding Label Smoothing [[arXiv2020]](<https://arxiv.org/abs/2006.11653>)
 - An Investigation of how Label Smoothing Affects Generalization [[arXiv2020]](<https://arxiv.org/abs/2010.12648>)
   
@@ -579,6 +589,8 @@ Awesome Out-of-distribution Detection [[GitHub]](<https://github.com/continuousm
 
 **ArXiv**
 
+- Decoupled PFNs: Identifiable Epistemic-Aleatoric Decomposition via Structured Synthetic Priors [[arXiv2026]](<https://arxiv.org/abs/2605.06413>)
+- Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference [[arXiv2026]](<https://arxiv.org/abs/2602.04596>)
 - Sources of Uncertainty in Machine Learning - A Statisticians’ View [[ArXiv2024]](<https://arxiv.org/pdf/2305.16703>)
 - How disentangled are your classification uncertainties? [[ArXiv2024]](<https://arxiv.org/abs/2408.12175>)
 

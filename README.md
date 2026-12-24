@@ -443,6 +443,7 @@ Awesome Conformal Prediction [[GitHub]](<https://github.com/valeman/awesome-conf
 
 **Conference**
 
+- ConfidenceBench: Evaluating Confidence Calibration in Large Language Models [[ICMLW2026]](<https://arxiv.org/abs/2607.20526>) - [[GitHub]](<https://github.com/mattffc/confidencebench>) - [[Leaderboard]](<https://confidencebench.com>)
 - Confidence Should Be Calibrated More Than One Turn Deep [[ACL2026]] (<https://arxiv.org/pdf/2604.05397>)
 - Grace: A generative approach to better confidence elicitation in large language models [[ACL2026]] (<https://arxiv.org/pdf/2509.09438>)
 - Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation [[ICLR2026]](<https://arxiv.org/abs/2510.04265>)

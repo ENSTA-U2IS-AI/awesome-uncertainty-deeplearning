@@ -588,6 +588,10 @@ Awesome Out-of-distribution Detection [[GitHub]](<https://github.com/continuousm
 
 - Benchmarking Uncertainty Disentanglement: Specialized Uncertainties for Specialized Tasks [[NeurIPS2024](<https://arxiv.org/abs/2402.19460>) - [[PyTorch]](<https://github.com/bmucsanyi/untangle>)
 
+**Journal**
+
+- Uncertainty Quantification in Pairwise Difference Learning for Classification [[Machine Learning2026]](<https://arxiv.org/abs/2610.21554>) - [[Python]](<https://github.com/Karim-53/pdll>)
+
 **ArXiv**
 
 - Decoupled PFNs: Identifiable Epistemic-Aleatoric Decomposition via Structured Synthetic Priors [[arXiv2026]](<https://arxiv.org/abs/2605.06413>)
